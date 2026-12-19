@@ -18,7 +18,7 @@ import { command as blackjack } from "./commands/blackjack.js";
 // import { command as linkosu } from "./commands/linkosu.js";
 // import { command as osu } from "./commands/osu.js";
 import { command as recent } from "./commands/recent.js";
-import { command as weather } from "./commands/weather.js";
+// import { command as weather } from "./commands/weather.js";
 import { command as topup } from "./commands/topup.js";
 
 const commands = [
