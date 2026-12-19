@@ -5,7 +5,7 @@ import { command as profile } from "./commands/profile.js";
 import { command as bet } from "./commands/bet.js";
 import { command as daily } from "./commands/daily.js";
 // import { command as leaderboard } from "./commands/leaderboard.js";
-import { command as gen } from "./commands/gen.js";
+// import { command as gen } from "./commands/gen.js";
 import { command as help } from "./commands/help.js";
 import { command as gacha } from "./commands/gacha.js";
 import { command as inventory } from "./commands/inventory.js";
@@ -27,7 +27,6 @@ const commands = [
   bet,
   daily,
   recent,
-  gen,
   help,
   gacha,
   blackjack,

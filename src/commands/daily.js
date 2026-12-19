@@ -37,8 +37,8 @@ export async function execute(interactions) {
     })
     return;
   }
-  const baseCredits = 10000;
-  const baseJades = 1600;
+  const baseCredits = 100000;
+  const baseJades = 8000;
   const tier = getTier(user.level)
   const creditMultiplier = 1 + tier * 0.5;
   const jadeMultiplier = 1 + tier * 0.25;
